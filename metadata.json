@@ -1,0 +1,5 @@
+{
+  "name": "Cyber Snake 3D",
+  "description": "A 3D implementation of the classic Snake game played on the surface of a rotating cube. Built with React, Three.js, and Tailwind.",
+  "requestFramePermissions": []
+}
